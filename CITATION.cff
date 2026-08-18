@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "2ndOE-MIL: second-order embedding-based MIL with spatial transcriptomic supervision"
+type: software
+license: GPL-3.0-or-later
+authors:
+  - family-names: "Lopes de Oliveira"
+    given-names: "Grinaldo"
+    email: "grinaldooliveira@ufba.br"
+    affiliation: "Intelligent Vision Research Lab, Institute of Computing, Federal University of Bahia"
+  - family-names: "dos Santos Júnior"
+    given-names: "Márcio"
+    email: "santosmarcio@ufba.br"
+    affiliation: "Intelligent Vision Research Lab, Institute of Computing, Federal University of Bahia"
+  - family-names: "Santos Vieira"
+    given-names: "Thiago"
+    email: "thiagovieira@ufba.br"
+    affiliation: "Intelligent Vision Research Lab, Institute of Computing, Federal University of Bahia"
+  - family-names: "Oliveira"
+    given-names: "Luciano"
+    email: "lrebouca@ufba.br"
+    affiliation: "Intelligent Vision Research Lab, Institute of Computing, Federal University of Bahia; Structural and Molecular Pathology Lab, Gonçalo Moniz Institute, Oswaldo Cruz Foundation"
+preferred-citation:
+  type: conference-paper
+  title: >-
+    Second-Order Embedding-Based MIL with Spatial Transcriptomic Supervision
+    for Nephropathology Diagnosis
+  year: 2026
+  collection-title: >-
+    Proceedings of the Conference on Graphics, Patterns and Images (SIBGRAPI)
+  authors:
+    - family-names: "Lopes de Oliveira"
+      given-names: "Grinaldo"
+    - family-names: "dos Santos Júnior"
+      given-names: "Márcio"
+    - family-names: "Santos Vieira"
+      given-names: "Thiago"
+    - family-names: "Oliveira"
+      given-names: "Luciano"
